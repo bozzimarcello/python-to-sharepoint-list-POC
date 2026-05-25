@@ -1,6 +1,10 @@
 # Secrets
 entra-id-keys.txt
 .env
+o365_token.txt
+
+# Screenshots
+screenshot.png
 
 # Python temp files
 __pycache__/
